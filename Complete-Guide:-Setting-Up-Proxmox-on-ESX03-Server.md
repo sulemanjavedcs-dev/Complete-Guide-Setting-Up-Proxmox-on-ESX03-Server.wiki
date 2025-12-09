@@ -1,4 +1,3 @@
-# Complete Guide: Setting Up Proxmox on ESX03 Server
 
 I'll guide you through the complete process of setting up Proxmox Virtual Environment on your ESX03 server in the server room.
 
